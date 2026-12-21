@@ -34,16 +34,7 @@ All programs take the board IP address as the first argument; nothing is compile
 
 Every program except `debug` writes to the board.
 
-## Parameter files
+## More
 
-Parameter files (register settings and matrix patterns) are not part of this repository; keep them
-with the experiment configuration. Lines starting with `#` are comments.
-
-## Changes from the original package
-
-- `RBCP::UDPRBCP::kNoDisp` became `RBCP::DebugMode::kNoDisp`, and the firmware version address is
-  `LBUS::BCT::kAddrVersion`, following the hul-common-lib API.
-- `include/network.hh` replaces the header of the same name in `CoreLib`; it only includes the
-  standard socket headers.
-- The Makefile builds against an installed hul-common-lib instead of the sibling `CoreLib`/`Common` directories.
-- The board address is no longer written in shell scripts; it is passed on the command line.
+- [Parameter files](docs/parameter-files.md)
+- [Changes from the original package](docs/changes-from-original.md)
